@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+
+    <style>
+
+        body {
+          font-family: 'Times New Roman', Times, serif;
+          background-color: cadetblue;
+          display: flex;
+          justify-content: center;
+          min-height: 100vh;
+          margin: 0;
+        } 
+
+        form {
+            background-color: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0 , 0 , 0, 0.1);
+            max-width: 450px;
+            width: 100% ;
+            box-sizing: border-box;
+        }
+
+        h1 {
+            text-align: center;
+            color: black;
+            margin-bottom: 25px;
+
+        }
+
+        label{
+            display: block  ;
+            margin-top: 15px;
+            font-weight: 600;
+            color: #333;
+        }
+        input[type="text"],
+        input[type="email"],
+        input[type="date"],
+
+        select {
+        display: block;
+        width: 100%;
+        padding: 10px;
+        margin-top: 6px;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        box-sizing: border-box;
+        }
+
+        
+        .radio-group {
+            margin-top: 10px;
+        }
+
+        .radio-group label {
+            display: inline-block;
+            margin-right: 15px;
+            font-weight: normal;
+        }
+
+        button {
+            margin-top: 25px;
+            padding: 12px;
+            width: 100% ;
+            background-color: #0077b6 ;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        button:hover {
+            background-color: aqua;
+        }
+    </style>
+
+</head>
+<body>
+    <form action="/procesar" method="post">
+        <h1>Formulario de Registro</h1>
+
+        <label for="nombre">Nombre completo:</label>
+        <input type="text" id="nombre" name="nombre" required>
+
+        <label for="email">Correo electrónico:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label>Género:</label>
+        <div class="radio-group">
+            <input type="radio" id="masculino" name="genero" value="masculino" >
+            <label for="masculino">Masculino</label>
+
+            <input type="radio" id="femenino" name="genero" value="femenino" >
+            <label for="masculino">Femenino</label>
+
+            <input type="radio" id="otro" name="genero" value="otro" >
+            <label for="masculino">Otro</label>
+
+        </div>
+
+         <label for="país">País de residencia:</label>
+         <select  id="país" name="país">
+           <option value="">----Selecciona un país----</option>
+           <option value="ecuador">Ecuador</option>
+           <option value="colombia">Colombia</option>
+           <option value="venezuela">Venezuela</option>
+           <option value="perú">Perú</option>
+           <option value="bolivia">Bolivia</option>
+           <option value="brasil">Brasil</option>
+           <option value="argentina">Argentina</option>
+           <option value="chile">Chile</option>
+           <option value="uruguay">Uruguay</option>
+           <option value="paraguay">Paraguay</option>
+         </select>
+
+         <label for="fecha">Fecha de nacimiento:</label>
+         <input type="date"  id="fecha" name="fecha">
+
+         <button type="submit">Enviar formulario</button>
+    </form>
+
+</body>
+</html>
